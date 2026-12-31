@@ -1,3 +1,7 @@
+# ⭐ EMPIEZA AQUÍ: abre la página en https://gabsrocks.github.io/pomiabspro/
+
+> **👉 [PomiABSPro — página funcionando](https://gabsrocks.github.io/pomiabspro/)** · guía rápida: [00-EMPIEZA-AQUI.md](00-EMPIEZA-AQUI.md)
+
 Bienvenido al proyecto PomiABSPro
 Información del proyecto
 
